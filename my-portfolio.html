@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Creative Designer & Video Editor portfolio — Video editing, custom gift cards, creative designs. Contact: +92 310 6012147" />
+  <title>Portfolio — Creative Designer & Video Editor</title>
+  <style>
+    /* --- Inline / Internal CSS as requested --- */
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Naskh Arabic UI', sans-serif;background:linear-gradient(180deg,#071122 0%, #081426 100%);color:#e6eef8}
+    .container{max-width:980px;margin:28px auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:0;color:var(--muted);font-size:13px}
+
+    /* Slides grid */
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);padding:18px;border-radius:14px;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .card .icon{font-size:28px}
+    .card h2{margin:8px 0 6px 0;font-size:16px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Why choose me */
+    .why{display:flex;flex-direction:column;gap:10px}
+    .features{display:flex;gap:10px;flex-wrap:wrap}
+    .feature{background:var(--glass);padding:10px 12px;border-radius:10px;font-size:14px;color:#dbeafe}
+
+    /* Contact bar fixed */
+    .contact-bar{position:fixed;left:16px;right:16px;bottom:18px;background:linear-gradient(90deg, rgba(6,182,212,0.14), rgba(124,58,237,0.12));padding:12px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.04)}
+    .contact-left{display:flex;gap:12px;align-items:center}
+    .phone{font-weight:700}
+    .btn{padding:10px 14px;border-radius:10px;border:none;background:var(--accent);color:#071426;font-weight:700;cursor:pointer}
+
+    /* Modal */
+    .modal-backdrop{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(3,7,18,0.6), rgba(3,7,18,0.85));z-index:999}
+    .modal{background:#071426;padding:20px;border-radius:12px;max-width:420px;width:90%;box-shadow:0 12px 40px rgba(2,6,23,0.7);text-align:center}
+    .modal h3{margin:0 0 10px 0}
+    .modal .number{font-size:20px;font-weight:800;margin:8px 0}
+    .small{color:var(--muted);font-size:13px}
+
+    footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">LC</div>
+        <div>
+          <h1>Creative Designer & Video Editor</h1>
+          <p class="lead">Video Editing • Smooth Transitions • Effects & Professional Cuts</p>
+        </div>
+      </div>
+      <div>
+        <button class="btn" id="contactTop">Contact: +92 310 6012147</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid" aria-label="Portfolio Slides">
+
+        <article class="card">
+          <div class="icon">💻</div>
+          <h2>I am a Creative Designer & Video Editor</h2>
+          <p>🎬 Video Editing, Smooth Transitions, Effects & Professional Cuts</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🎁</div>
+          <h2>Custom Gift Cards</h2>
+          <p>💌 Beautiful Birthday Cards, Anniversary Cards & Personalized Greetings</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🎨</div>
+          <h2>Creative Designs</h2>
+          <p>✨ Posters, Digital Cards, Invitations & More</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">📩</div>
+          <h2>Why Choose Me?</h2>
+          <div class="why">
+            <div class="features">
+              <div class="feature">✔️ Professional Work</div>
+              <div class="feature">✔️ On-Time Delivery</div>
+              <div class="feature">✔️ Creative & Unique Designs</div>
+            </div>
+            <p class="small">میں آپ کے برانڈ کے لئے منفرد مواد تیار کرتا/کرتی ہوں جو آپ کے پیغام کو واضح انداز میں پہنچائے۔</p>
+          </div>
+        </article>
+
+      </section>
+
+      <section style="margin-top:22px;" aria-label="Portfolio details">
+        <div class="card">
+          <h2>نمونہ کام</h2>
+          <p class="small">یہ صفحہ ایک واحد، مکمل طور پر عملی HTML فائل ہے جسے آپ براہِ راست اپنے سرور یا لوکل کمپیوٹر پر رکھ کر چلا سکتے ہیں۔ فون نمبر پر کلک کرنے سے آپ کا نمبر فوراً دکھایا جائے گا اور موبائل پر کال ڈائل کرنے کا بھی آپشن ملے گا۔</p>
+        </div>
+      </section>
+
+      <footer>
+        <p>© <span id="year"></span> Linkcode AI — Portfolio</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Contact bar -->
+  <div class="contact-bar" role="region" aria-label="Contact bar">
+    <div class="contact-left">
+      <div>
+        <div style="font-size:13px;color:var(--muted)">فوری رابطہ کریں</div>
+        <div class="phone">+92 310 6012147</div>
+      </div>
+    </div>
+    <div>
+      <button class="btn" id="contactBtn">Show Phone & Call</button>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Call / Copy Number</h3>
+      <div class="number" id="phoneNumber">+92 310 6012147</div>
+      <p class="small">"Call" بٹن پر ٹیپ کریں تاکہ موبائل پر ڈائل ہو یا "Copy" کر کے نمبر کو کہیں بھی چسپاں کریں۔</p>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:12px">
+        <a id="telLink" class="btn" href="tel:+923106012147">Call</a>
+        <button class="btn" id="copyBtn">Copy</button>
+        <button class="btn" id="closeBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Inline JS as requested (for redirection & interactivity)
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const modal = document.getElementById('modal');
+    const contactBtn = document.getElementById('contactBtn');
+    const contactTop = document.getElementById('contactTop');
+    const closeBtn = document.getElementById('closeBtn');
+    const copyBtn = document.getElementById('copyBtn');
+    const phone = '+92 310 6012147';
+    const telLink = document.getElementById('telLink');
+
+    function openModal(){
+      modal.style.display = 'flex';
+    }
+    function closeModal(){
+      modal.style.display = 'none';
+    }
+    contactBtn.addEventListener('click', () => { openModal(); });
+    contactTop.addEventListener('click', () => { openModal(); });
+    closeBtn.addEventListener('click', () => { closeModal(); });
+
+    // Copy to clipboard with fallback
+    copyBtn.addEventListener('click', async () => {
+      try{
+        await navigator.clipboard.writeText(phone);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(()=> copyBtn.textContent = 'Copy',1400);
+      }catch(e){
+        alert('اپنے فون پر نمبر کو لمبا دبائیں اور کاپی کریں: ' + phone);
+      }
+    });
+
+    // If user clicks outside the modal content, close it
+    modal.addEventListener('click', (e)=>{
+      if(e.target === modal) closeModal();
+    });
+
+    // Make tel link dynamic (useful if you change number)
+    telLink.setAttribute('href', 'tel:' + phone.replace(/\s+/g,''));
+
+    // Accessibility: close modal with Escape
+    window.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
